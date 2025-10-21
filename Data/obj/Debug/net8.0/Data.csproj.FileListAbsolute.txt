@@ -1,0 +1,17 @@
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Data.deps.json
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Data.runtimeconfig.json
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Data.dll
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Data.pdb
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Models.dll
+E:\TaskOutSourcy\Data\bin\Debug\net8.0\Models.pdb
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.dll
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\refint\Data.dll
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.pdb
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\Data.genruntimeconfig.cache
+E:\TaskOutSourcy\Data\obj\Debug\net8.0\ref\Data.dll

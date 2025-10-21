@@ -1,0 +1,6 @@
+@ProsentionLayer_HostAddress = http://localhost:5056
+
+GET {{ProsentionLayer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

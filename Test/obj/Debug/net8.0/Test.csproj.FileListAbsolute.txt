@@ -1,0 +1,5 @@
+E:\TaskOutSourcy\Test\obj\Debug\net8.0\Test.csproj.AssemblyReference.cache
+E:\TaskOutSourcy\Test\obj\Debug\net8.0\Test.GeneratedMSBuildEditorConfig.editorconfig
+E:\TaskOutSourcy\Test\obj\Debug\net8.0\Test.AssemblyInfoInputs.cache
+E:\TaskOutSourcy\Test\obj\Debug\net8.0\Test.AssemblyInfo.cs
+E:\TaskOutSourcy\Test\obj\Debug\net8.0\Test.csproj.CoreCompileInputs.cache
